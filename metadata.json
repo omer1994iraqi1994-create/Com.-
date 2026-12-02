@@ -1,0 +1,6 @@
+{
+  "name": "Super Market Pro",
+  "description": "تطبيق متكامل لإدارة السوبر ماركت والمبيعات والمخزون والديون والمصروفات والتقارير باللغتين العربية والإنجليزية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
